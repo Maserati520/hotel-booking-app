@@ -1,0 +1,159 @@
+[
+  {
+    "id": "1",
+    "name": "Kigali Serena Hotel",
+    "location": "Kigali, Rwanda",
+    "pricePerNight": 150,
+    "rating": 4.8,
+    "reviews": 320,
+    "type": "Hotel",
+    "amenities": ["Free WiFi", "Pool", "Breakfast included", "Spa", "Gym"],
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800"
+    ],
+    "description": "A luxury hotel in the heart of Kigali with stunning views of the city.",
+    "roomTypes": [
+      { "name": "Standard Room", "capacity": 2, "price": 150 },
+      { "name": "Deluxe Room", "capacity": 2, "price": 200 },
+      { "name": "Suite", "capacity": 4, "price": 350 }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Radisson Blu Hotel",
+    "location": "Kigali, Rwanda",
+    "pricePerNight": 120,
+    "rating": 4.6,
+    "reviews": 215,
+    "type": "Hotel",
+    "amenities": ["Free WiFi", "Pool", "Restaurant", "Bar", "Parking"],
+    "images": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800"
+    ],
+    "description": "Modern hotel offering world-class amenities and comfort in Kigali.",
+    "roomTypes": [
+      { "name": "Standard Room", "capacity": 2, "price": 120 },
+      { "name": "Superior Room", "capacity": 2, "price": 160 },
+      { "name": "Suite", "capacity": 4, "price": 280 }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Lake Kivu Serena Hotel",
+    "location": "Rubavu, Rwanda",
+    "pricePerNight": 180,
+    "rating": 4.9,
+    "reviews": 180,
+    "type": "Resort",
+    "amenities": ["Free WiFi", "Pool", "Lake View", "Breakfast included", "Water Sports"],
+    "images": [
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800"
+    ],
+    "description": "A stunning resort on the shores of Lake Kivu with breathtaking views.",
+    "roomTypes": [
+      { "name": "Lake View Room", "capacity": 2, "price": 180 },
+      { "name": "Deluxe Lake View", "capacity": 2, "price": 230 },
+      { "name": "Presidential Suite", "capacity": 4, "price": 450 }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "One&Only Nyungwe House",
+    "location": "Nyungwe, Rwanda",
+    "pricePerNight": 350,
+    "rating": 5.0,
+    "reviews": 95,
+    "type": "Villa",
+    "amenities": ["Free WiFi", "Private Pool", "All Inclusive", "Safari", "Spa"],
+    "images": [
+      "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=800",
+      "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=800"
+    ],
+    "description": "An exclusive villa retreat in the heart of Nyungwe Forest.",
+    "roomTypes": [
+      { "name": "Forest Villa", "capacity": 2, "price": 350 },
+      { "name": "Grand Villa", "capacity": 4, "price": 600 }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Gorilla's Nest Lodge",
+    "location": "Musanze, Rwanda",
+    "pricePerNight": 220,
+    "rating": 4.7,
+    "reviews": 142,
+    "type": "Resort",
+    "amenities": ["Free WiFi", "Breakfast included", "Gorilla Trekking", "Fireplace", "Garden"],
+    "images": [
+      "https://images.unsplash.com/photo-1544124499-58912cbddaad?w=800",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800"
+    ],
+    "description": "A cozy mountain lodge near Volcanoes National Park, perfect for gorilla trekking.",
+    "roomTypes": [
+      { "name": "Standard Cottage", "capacity": 2, "price": 220 },
+      { "name": "Deluxe Cottage", "capacity": 2, "price": 280 },
+      { "name": "Family Cottage", "capacity": 4, "price": 380 }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Heaven Restaurant & Boutique Hotel",
+    "location": "Kigali, Rwanda",
+    "pricePerNight": 95,
+    "rating": 4.5,
+    "reviews": 267,
+    "type": "Hotel",
+    "amenities": ["Free WiFi", "Restaurant", "Bar", "City View", "Breakfast included"],
+    "images": [
+      "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800",
+      "https://images.unsplash.com/photo-1631049552057-403cdb8f0658?w=800"
+    ],
+    "description": "A charming boutique hotel with an award-winning restaurant in Kigali.",
+    "roomTypes": [
+      { "name": "Standard Room", "capacity": 2, "price": 95 },
+      { "name": "Superior Room", "capacity": 2, "price": 130 }
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Bisate Lodge",
+    "location": "Musanze, Rwanda",
+    "pricePerNight": 400,
+    "rating": 4.9,
+    "reviews": 88,
+    "type": "Villa",
+    "amenities": ["Free WiFi", "All Inclusive", "Gorilla Trekking", "Private Deck", "Butler Service"],
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800",
+      "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800"
+    ],
+    "description": "An ultra-luxury eco-lodge set in an ancient volcanic crater near the gorillas.",
+    "roomTypes": [
+      { "name": "Forest Villa", "capacity": 2, "price": 400 },
+      { "name": "Grand Forest Villa", "capacity": 4, "price": 700 }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Kigali Marriott Hotel",
+    "location": "Kigali, Rwanda",
+    "pricePerNight": 110,
+    "rating": 4.4,
+    "reviews": 389,
+    "type": "Hotel",
+    "amenities": ["Free WiFi", "Pool", "Gym", "Restaurant", "Business Center"],
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800"
+    ],
+    "description": "A full-service international hotel in the center of Kigali city.",
+    "roomTypes": [
+      { "name": "Standard Room", "capacity": 2, "price": 110 },
+      { "name": "Deluxe Room", "capacity": 2, "price": 150 },
+      { "name": "Executive Suite", "capacity": 4, "price": 300 }
+    ]
+  }
+]
