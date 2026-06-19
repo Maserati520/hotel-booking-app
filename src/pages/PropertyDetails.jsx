@@ -18,7 +18,7 @@ export default function PropertyDetails() {
       <div className="font-sans min-h-screen bg-neutral-50 flex flex-col justify-between">
         <div>
           <Navbar />
-          <div className="max-w-7xl mx-auto px-4 py-20 text-center">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
             <h2 className="text-2xl font-bold text-neutral-800 mb-4">Property not found</h2>
             <Link to="/search" className="bg-accent-blue hover:bg-accent-hover text-white px-6 py-2.5 rounded font-bold text-sm">
               Back to Search

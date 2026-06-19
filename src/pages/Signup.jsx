@@ -25,8 +25,8 @@ export default function Signup() {
   return (
     <div className="font-sans min-h-screen bg-neutral-50 flex flex-col justify-between">
       {/* Simple logo header */}
-      <header className="bg-primary text-white py-4 px-6 border-b border-primary-light">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+      <header className="bg-primary text-white py-4 border-b border-primary-light">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2 text-2xl font-bold tracking-tight">
             <svg
               className="w-8 h-8 text-accent fill-current"

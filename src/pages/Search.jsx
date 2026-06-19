@@ -183,7 +183,7 @@ export default function Search() {
             placeholder="e.g. Kigali"
           />
         </div>
-
+       {/*calendar popup*/}
         <div>
           <label className="block text-xs font-semibold mb-1">Check-in</label>
           <input

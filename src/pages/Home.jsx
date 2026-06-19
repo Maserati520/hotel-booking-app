@@ -134,8 +134,8 @@ export default function Home() {
         <Navbar />
 
         {/* HERO SECTION */}
-        <section className="bg-[#003580] text-white pt-12 pb-24 px-4 md:px-8 lg:px-12">
-          <div className="max-w-7xl mx-auto">
+        <section className="bg-[#003580] text-white pt-12 pb-24">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-4 leading-tight">
               Find your next stay
             </h1>
@@ -353,8 +353,8 @@ export default function Home() {
             <h2 className="text-2xl font-bold text-neutral-800">Offers</h2>
             <p className="text-neutral-500 text-sm -mt-2 font-normal">Promotions, deals, and special offers for you</p>
             
-            <div className="bg-white rounded-lg overflow-hidden border border-neutral-200 shadow-sm flex flex-col md:flex-row items-stretch hover:shadow-md transition-shadow relative">
-              <div className="p-8 flex flex-col justify-between flex-1 space-y-4 md:max-w-xl">
+            <div className="bg-white rounded-lg overflow-hidden border border-neutral-200 shadow-sm grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_18rem] lg:grid-cols-[minmax(0,1fr)_24rem] hover:shadow-md transition-shadow">
+              <div className="p-8 flex flex-col justify-between space-y-4">
                 <div>
                   <span className="text-xs font-semibold text-neutral-500 block mb-1">Escape for less with our Getaway Deals</span>
                   <h3 className="text-2xl font-extrabold text-neutral-800 mb-2">No catch. Just getaways.</h3>
@@ -370,7 +370,7 @@ export default function Home() {
                 </button>
               </div>
               
-              <div className="hidden md:block w-72 lg:w-96 relative min-h-[200px]">
+              <div className="relative min-h-[190px] md:min-h-[220px] md:h-full">
                 <img
                   src="https://images.unsplash.com/photo-1544124499-58912cbddaad?w=600"
                   alt="Beach gateway deal promotion"
